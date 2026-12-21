@@ -21080,3 +21080,16 @@ skills:
   - business
   - analytics
   - productivity
+- id: ace-data-cloud-seedream-image
+  title: Seedream Image
+  description: Extract ordered transparent PNG layers from a reference image through the metered Seedream API, with optional text recognition and task lookup.
+  author: Ace Data Cloud
+  author_url: https://github.com/AceDataCloud
+  author_github: AceDataCloud
+  license: Apache-2.0
+  license_url: https://raw.githubusercontent.com/AceDataCloud/Skills/e7c79bfe129fbef0b78e416d93fb372ffb8811ca/LICENSE
+  skill_url: https://github.com/AceDataCloud/Skills/tree/main/skills/seedream-image
+  skill_download_url: https://github.com/AceDataCloud/Skills/tree/main/skills/seedream-image
+  tags:
+  - ai
+  - design
